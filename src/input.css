@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-Thin.ttf") format("truetype");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-Light.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-ExtraBold.ttf") format("truetype");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geist";
+    src: url("src/assets/fonts/Geist-Black.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@theme {
+    --breakpoint-sm: 315px;
+    --breakpoint-ms: 600px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-ml: 1100px;
+    --breakpoint-xl: 1145px;
+
+    --font-geist: "Geist", sans-serif;
+
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    --color-primary-100: #69E6FF;
+    --color-primary-200: #3CCEFA;
+    --color-primary-300: #0CB4F3;
+    --color-primary-400: #059CDA;
+    --color-primary-500: #0084C0;
+
+    --color-secondary-100: #696300;
+    --color-secondary-200: #ADA400;
+    --color-secondary-300: #F1E400;
+    --color-secondary-400: #FFF54C;
+
+    --container-padding: 12px;
+    --container-padding-md: 2px;
+
+    --animation-movingY: move 3s linear infinite;
+    --animation-spin: spin 1s linear infinite;
+    --animation-ping: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+    --animation-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    --animation-bounce: bounce 1s infinite;
+}
+
+@layer components {
+    /* Reset all elements' margin and padding */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    html * {
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav-link-active {
+        @apply block py-2 px-3 font-geist font-medium text-white bg-primary-400 rounded-sm md:bg-transparent md:text-primary-300;
+    }
+
+    .nav-link {
+        @apply block py-2 px-3 font-geist font-medium text-gray-900 rounded-sm hover:bg-primary-400 md:hover:bg-transparent md:hover:text-primary-400;
+    }
+
+    .btn-primary {
+        @apply px-6 py-2 transition-all duration-100 rounded-sm text-white text-sm md:text-[1rem] font-geist tracking-normal font-medium bg-primary-300 hover:bg-primary-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-300;
+    }
+    
+    .input-label {
+        @apply block font-geist font-medium mb-2 text-lg text-gray-900 mt-4;
+    }
+
+    .input-custom {
+        @apply bg-gray-50 border border-gray-300 text-gray-900 font-geist text-sm rounded-lg focus:ring-primary-400 focus:border-primary-400 block w-full p-2.5;
+    }
+
+    .btn-primary-outline {
+        @apply px-6 py-2 transition-all border border-primary-300 duration-100 rounded-sm text-primary-300 text-sm md:text-[1rem] font-geist tracking-normal font-medium bg-white hover:bg-primary-400 hover:text-gray-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-300;
+    }
+
+    .btn-secondary {
+        @apply px-6 py-2 transition-all duration-100 rounded-sm text-gray-800 text-sm md:text-[1rem] font-geist tracking-normal font-medium bg-secondary-300 hover:bg-secondary-400 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary-300;
+    }
+}
